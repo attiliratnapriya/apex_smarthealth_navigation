@@ -1,0 +1,161 @@
+{
+  "hospital_name": "Apex SmartHealth Hospital",
+  "catalog_version": "2026.1",
+  "time_slots": [
+    "09:00 AM - 10:00 AM",
+    "11:00 AM - 12:00 PM",
+    "02:30 PM - 03:30 PM",
+    "04:30 PM - 05:30 PM"
+  ],
+  "diagnostic_tests": [
+    {
+      "test_id": "TEST_01",
+      "name": "Complete Blood Count (CBC) & Lipid Panel",
+      "category": "Blood & Pathology",
+      "dept_id": "DEPT_PATHOLOGY",
+      "department": "Pathology & Blood Collection Lab",
+      "registry_department_name": "Pathology & Blood Collection Laboratory",
+      "location": "Building A, 1st Floor, Room 104",
+      "prep": "Fasting 8 hours",
+      "cost_inr": 650,
+      "cost_display": "₹650",
+      "duration_mins": 15,
+      "duration_display": "15 mins",
+      "nav_query": "Take me to Pathology & Blood Collection Laboratory for my booked Complete Blood Count (CBC) & Lipid Panel blood test"
+    },
+    {
+      "test_id": "TEST_02",
+      "name": "12-Lead ECG & Echocardiogram",
+      "category": "Cardiac Diagnostics",
+      "dept_id": "DEPT_CARD",
+      "department": "Cardiology",
+      "registry_department_name": "Cardiology & Cardiac Care",
+      "location": "Building A, 2nd Floor, Wing East",
+      "prep": "None",
+      "cost_inr": 1500,
+      "cost_display": "₹1,500",
+      "duration_mins": 25,
+      "duration_display": "25 mins",
+      "nav_query": "Take me to Cardiology & Cardiac Care for my booked 12-Lead ECG & Echocardiogram cardiac evaluation"
+    },
+    {
+      "test_id": "TEST_03",
+      "name": "Digital X-Ray (Chest / Orthopedic Joint)",
+      "category": "Radiology & Imaging",
+      "dept_id": "DEPT_RADIOLOGY",
+      "department": "Radiology & Diagnostic Imaging",
+      "registry_department_name": "Radiology & Diagnostic Imaging (MRI / CT / X-Ray)",
+      "location": "Building A, Basement 1, Blue Corridor",
+      "prep": "Remove metal objects",
+      "cost_inr": 800,
+      "cost_display": "₹800",
+      "duration_mins": 15,
+      "duration_display": "15 mins",
+      "nav_query": "Take me to Radiology & Diagnostic Imaging for my booked Digital X-Ray imaging scan"
+    },
+    {
+      "test_id": "TEST_04",
+      "name": "3T MRI Brain / Spine Scan",
+      "category": "Radiology & Imaging",
+      "dept_id": "DEPT_RADIOLOGY",
+      "department": "Radiology & Diagnostic Imaging",
+      "registry_department_name": "Radiology & Diagnostic Imaging (MRI / CT / X-Ray)",
+      "location": "Building A, Basement 1, Blue Corridor",
+      "prep": "No metal implants, 4-hr fasting",
+      "cost_inr": 5500,
+      "cost_display": "₹5,500",
+      "duration_mins": 40,
+      "duration_display": "40 mins",
+      "nav_query": "Take me to Radiology & Diagnostic Imaging for my booked 3T MRI brain scan"
+    },
+    {
+      "test_id": "TEST_05",
+      "name": "Comprehensive Diabetic & Thyroid Checkup",
+      "category": "Blood & Pathology",
+      "dept_id": "DEPT_PATHOLOGY",
+      "department": "Pathology & Blood Collection Lab",
+      "registry_department_name": "Pathology & Blood Collection Laboratory",
+      "location": "Building A, 1st Floor, Room 104",
+      "prep": "Morning fasting required",
+      "cost_inr": 1200,
+      "cost_display": "₹1,200",
+      "duration_mins": 20,
+      "duration_display": "20 mins",
+      "nav_query": "Take me to Pathology & Blood Collection Laboratory for my booked fasting blood sample thyroid test"
+    },
+    {
+      "test_id": "TEST_06",
+      "name": "Retinal & Comprehensive Vision Screening",
+      "category": "Ophthalmology & Eye Care",
+      "dept_id": "DEPT_OPHTHALMOLOGY",
+      "department": "Ophthalmology",
+      "registry_department_name": "Ophthalmology & Eye Care Clinic",
+      "location": "Building C, 2nd Floor, Wing East",
+      "prep": "Avoid driving if pupils dilated",
+      "cost_inr": 700,
+      "cost_display": "₹700",
+      "duration_mins": 30,
+      "duration_display": "30 mins",
+      "nav_query": "Take me to Ophthalmology & Eye Care Clinic for my booked retinal checkup and vision test"
+    }
+  ],
+  "returning_patients": [
+    {
+      "patient_id": "P-101",
+      "name": "Ramesh Kumar",
+      "age": 62,
+      "phone": "+91-98450-11201",
+      "history": "Hypertension, Past ECG 6 months ago",
+      "past_tests": [
+        {
+          "test": "12-Lead ECG",
+          "date": "6 months ago",
+          "result_note": "Normal Sinus Rhythm; routine follow-up advised"
+        },
+        {
+          "test": "Lipid Panel",
+          "date": "6 months ago",
+          "result_note": "Borderline LDL; on maintenance antihypertensive therapy"
+        }
+      ]
+    },
+    {
+      "patient_id": "P-102",
+      "name": "Ananya Rao",
+      "age": 29,
+      "phone": "+91-98450-22304",
+      "history": "Asthma, Past Chest X-Ray",
+      "past_tests": [
+        {
+          "test": "Digital Chest X-Ray",
+          "date": "1 year ago",
+          "result_note": "Clear lung fields; mild bronchial wall thickening"
+        },
+        {
+          "test": "Complete Blood Count (CBC)",
+          "date": "8 months ago",
+          "result_note": "Within normal reference range"
+        }
+      ]
+    },
+    {
+      "patient_id": "P-103",
+      "name": "Vikram Singh",
+      "age": 45,
+      "phone": "+91-98450-33409",
+      "history": "Type 2 Diabetes, Past HbA1c & Knee X-Ray",
+      "past_tests": [
+        {
+          "test": "HbA1c & Fasting Glucose",
+          "date": "4 months ago",
+          "result_note": "HbA1c 7.1%; monitoring glycemic control"
+        },
+        {
+          "test": "Right Knee X-Ray",
+          "date": "9 months ago",
+          "result_note": "Mild medial joint space narrowing"
+        }
+      ]
+    }
+  ]
+}

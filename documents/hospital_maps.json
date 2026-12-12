@@ -1,0 +1,268 @@
+[
+  {
+    "origin": "Main Entrance / Help Desk",
+    "destination_dept_id": "DEPT_EMERGENCY",
+    "floor_level": "Ground Floor",
+    "elevator_stair_notes": "Direct ground level emergency driveway entrance; zero steps.",
+    "step_by_step_directions": [
+      {"step": 1, "instruction": "Enter through Main Entrance / Lobby.", "landmark": "Main Entrance / Lobby", "icon": "🚪"},
+      {"step": 2, "instruction": "Follow solid RED floor line past Central Atrium & Help Desk.", "landmark": "Central Atrium & Help Desk", "icon": "🔴"},
+      {"step": 3, "instruction": "Proceed to Red Bay sliding doors at Building A North side.", "landmark": "Red Bay Sliding Doors", "icon": "🚑"},
+      {"step": 4, "instruction": "Report immediately to Triage Desk 1 for instant trauma admission.", "landmark": "Emergency & Trauma Red Bay", "icon": "🚨"}
+    ],
+    "visual_landmarks": ["Main Entrance / Lobby", "Central Atrium & Help Desk", "Red Floor Line", "Red Bay Sliding Doors", "Triage Desk 1"],
+    "wheelchair_accessible_route": [
+      {"step": 1, "instruction": "Enter via direct drive-in Ambulance & Stretcher Ramp.", "landmark": "Main Entrance / Ambulance Ramp", "icon": "🚑"},
+      {"step": 2, "instruction": "Pass Central Atrium along wide level emergency lane.", "landmark": "Central Atrium & Help Desk", "icon": "♿"},
+      {"step": 3, "instruction": "Bypass stairs via Elevator Bay 1 priority stretcher corridor.", "landmark": "Elevator Bay 1 (Wheelchair Priority)", "icon": "🛗"},
+      {"step": 4, "instruction": "Enter automatic sensor sliding doors into Resuscitation Bay 1.", "landmark": "Emergency & Trauma Red Bay", "icon": "🏥"}
+    ],
+    "standard_coordinates": [
+      [10, 50, "Main Entrance / Lobby"],
+      [25, 50, "Central Atrium & Help Desk"],
+      [56, 54, "Red Bay Sliding Doors (Building A)"],
+      [68, 67, "Emergency & Trauma Red Bay (Triage Desk 1)"]
+    ],
+    "wheelchair_coordinates": [
+      [10, 50, "Main Entrance / Ambulance Ramp"],
+      [25, 50, "Central Atrium & Help Desk"],
+      [40, 35, "Elevator Bay 1 (Priority Stretcher Corridor)"],
+      [68, 67, "Emergency & Trauma Red Bay (Stretcher Bay 1)"]
+    ]
+  },
+  {
+    "origin": "Main Entrance / Help Desk",
+    "destination_dept_id": "DEPT_CARD",
+    "floor_level": "2nd Floor",
+    "elevator_stair_notes": "Main Staircase A or Elevator Bay 1 available to reach Building A 2nd Floor East Wing.",
+    "step_by_step_directions": [
+      {"step": 1, "instruction": "Enter through Main Entrance / Lobby.", "landmark": "Main Entrance / Lobby", "icon": "🚪"},
+      {"step": 2, "instruction": "Walk past Central Atrium & Help Desk toward central core.", "landmark": "Central Atrium & Help Desk", "icon": "🚶"},
+      {"step": 3, "instruction": "Ascend Main Staircase A up to the 2nd Floor.", "landmark": "Main Staircase A", "icon": "🪜"},
+      {"step": 4, "instruction": "Turn right into Building A East Wing corridor past Cardiac ICU.", "landmark": "Building A East Corridor", "icon": "➡️"},
+      {"step": 5, "instruction": "Room 205 is 30m ahead on the right with Blue Door marker.", "landmark": "Room 205 - Cardiology", "icon": "📍"}
+    ],
+    "visual_landmarks": ["Main Entrance / Lobby", "Central Atrium & Help Desk", "Main Staircase A", "Cardiac ICU Glass Doors", "Blue Door Room 205"],
+    "wheelchair_accessible_route": [
+      {"step": 1, "instruction": "Enter via smooth Wheelchair Ramp at Main Entrance.", "landmark": "Main Entrance / Wheelchair Ramp", "icon": "♿"},
+      {"step": 2, "instruction": "Cross Central Atrium along step-free wide hallway.", "landmark": "Central Atrium & Help Desk", "icon": "🚶"},
+      {"step": 3, "instruction": "Bypass stairs and take Elevator Bay 1 (Braille + Voice) to 2nd Floor.", "landmark": "Elevator Bay 1 (Wheelchair Priority)", "icon": "🛗"},
+      {"step": 4, "instruction": "Exit through automatic double doors into Building A East Wing.", "landmark": "Wing East Automatic Doors", "icon": "➡️"},
+      {"step": 5, "instruction": "Enter zero-threshold doorway into Cardiology Room 205.", "landmark": "Room 205 - Cardiology", "icon": "📍"}
+    ],
+    "standard_coordinates": [
+      [10, 50, "Main Entrance / Lobby"],
+      [25, 50, "Central Atrium & Help Desk"],
+      [40, 65, "Main Staircase A (Up to 2nd Floor)"],
+      [60, 62, "Building A East Corridor (Cardiac ICU)"],
+      [87, 65, "Cardiology & Cardiac Care (Room 205)"]
+    ],
+    "wheelchair_coordinates": [
+      [10, 50, "Main Entrance / Wheelchair Ramp"],
+      [25, 50, "Central Atrium & Help Desk"],
+      [40, 35, "Elevator Bay 1 (Wheelchair Priority to 2nd Fl)"],
+      [60, 62, "Building A Wing East Automatic Doors"],
+      [87, 65, "Cardiology & Cardiac Care (Room 205)"]
+    ]
+  },
+  {
+    "origin": "Main Entrance / Help Desk",
+    "destination_dept_id": "DEPT_ORTHO",
+    "floor_level": "Ground Floor",
+    "elevator_stair_notes": "Ground floor access; step-free level path via Elevator Bay 1 connector or North Sky-Walk.",
+    "step_by_step_directions": [
+      {"step": 1, "instruction": "Enter through Main Entrance / Lobby.", "landmark": "Main Entrance / Lobby", "icon": "🚪"},
+      {"step": 2, "instruction": "Check in at Central Atrium & Help Desk.", "landmark": "Central Atrium & Help Desk", "icon": "📋"},
+      {"step": 3, "instruction": "Pass Main Staircase A and cross Sky-Walk Bridge to Building B.", "landmark": "Building B Sky-Walk & Desk B", "icon": "🌉"},
+      {"step": 4, "instruction": "Turn left into Wing West Green Corridor past Plaster Cast Room.", "landmark": "Wing West Cast Room", "icon": "⬅️"},
+      {"step": 5, "instruction": "Room 108 is straight ahead at corridor end.", "landmark": "Room 108 - Orthopedics", "icon": "📍"}
+    ],
+    "visual_landmarks": ["Main Entrance / Lobby", "Central Atrium", "Sky-Walk Bridge", "Registration Desk B", "Plaster Cast Room", "Room 108"],
+    "wheelchair_accessible_route": [
+      {"step": 1, "instruction": "Enter via level Wheelchair Ramp at Main Entrance.", "landmark": "Main Entrance / Wheelchair Ramp", "icon": "♿"},
+      {"step": 2, "instruction": "Proceed across Central Atrium anti-slip flooring.", "landmark": "Central Atrium & Help Desk", "icon": "🚶"},
+      {"step": 3, "instruction": "Route past Elevator Bay 1 step-free West connector (bypassing stairs).", "landmark": "Elevator Bay 1 (Wheelchair Priority)", "icon": "🛗"},
+      {"step": 4, "instruction": "Follow wide 2.5m West Corridor into Building B Desk B.", "landmark": "Building B Accessible Desk B", "icon": "📋"},
+      {"step": 5, "instruction": "Enter automated sliding doors into Room 108.", "landmark": "Room 108 - Orthopedics", "icon": "📍"}
+    ],
+    "standard_coordinates": [
+      [10, 50, "Main Entrance / Lobby"],
+      [25, 50, "Central Atrium & Help Desk"],
+      [40, 65, "Main Staircase A Connector"],
+      [35, 76, "Building B Sky-Walk & Registration Desk B"],
+      [26, 87, "Orthopedics & Joint Care (Room 108)"]
+    ],
+    "wheelchair_coordinates": [
+      [10, 50, "Main Entrance / Wheelchair Ramp"],
+      [25, 50, "Central Atrium & Help Desk"],
+      [40, 35, "Elevator Bay 1 (Step-Free West Connector)"],
+      [35, 76, "Building B Accessible Counter Desk B"],
+      [26, 87, "Orthopedics & Joint Care (Room 108)"]
+    ]
+  },
+  {
+    "origin": "Main Entrance / Help Desk",
+    "destination_dept_id": "DEPT_PEDIATRICS",
+    "floor_level": "1st Floor",
+    "elevator_stair_notes": "Main Staircase A or Elevator Bay 1 to 1st Floor South Wing.",
+    "step_by_step_directions": [
+      {"step": 1, "instruction": "Enter through Main Entrance / Lobby.", "landmark": "Main Entrance / Lobby", "icon": "🚪"},
+      {"step": 2, "instruction": "Pass Central Atrium & Help Desk toward vertical access hub.", "landmark": "Central Atrium & Help Desk", "icon": "🌳"},
+      {"step": 3, "instruction": "Take Main Staircase A up to the 1st Floor.", "landmark": "Main Staircase A", "icon": "🪜"},
+      {"step": 4, "instruction": "Follow Yellow Footprint floor decals into Building C Child Play Zone.", "landmark": "Building C Play Zone", "icon": "🧸"},
+      {"step": 5, "instruction": "Room 120 is adjacent to the Immunization Room.", "landmark": "Room 120 - Pediatrics", "icon": "📍"}
+    ],
+    "visual_landmarks": ["Main Entrance / Lobby", "Central Atrium", "Main Staircase A", "Yellow Footprints", "Child Play Zone", "Room 120"],
+    "wheelchair_accessible_route": [
+      {"step": 1, "instruction": "Enter via paved step-free ramp at Main Entrance.", "landmark": "Main Entrance / Step-Free Ramp", "icon": "♿"},
+      {"step": 2, "instruction": "Cross Central Atrium following wide garden walkway.", "landmark": "Central Atrium & Help Desk", "icon": "🌳"},
+      {"step": 3, "instruction": "Bypass stairs using Elevator Bay 1 (Stroller & Wheelchair Priority) to 1st Floor.", "landmark": "Elevator Bay 1 (Wheelchair Priority)", "icon": "🛗"},
+      {"step": 4, "instruction": "Follow yellow floor path into Building C Room 120 wide doors.", "landmark": "Room 120 - Pediatrics", "icon": "📍"}
+    ],
+    "standard_coordinates": [
+      [10, 50, "Main Entrance / Lobby"],
+      [25, 50, "Central Atrium & Help Desk"],
+      [40, 65, "Main Staircase A (Up to 1st Floor)"],
+      [56, 22, "Building C South Courtyard & Play Zone"],
+      [70, 18, "Pediatrics & Child Health (Room 120)"]
+    ],
+    "wheelchair_coordinates": [
+      [10, 50, "Main Entrance / Step-Free Ramp"],
+      [25, 50, "Central Atrium & Help Desk"],
+      [40, 35, "Elevator Bay 1 (Stroller & Wheelchair to 1st Fl)"],
+      [70, 18, "Pediatrics & Child Health (Room 120)"]
+    ]
+  },
+  {
+    "origin": "Main Entrance / Help Desk",
+    "destination_dept_id": "DEPT_RADIOLOGY",
+    "floor_level": "Basement 1",
+    "elevator_stair_notes": "Basement level B1; Elevator Bay 1 equipped for stretchers; Main Staircase A goes down to B1.",
+    "step_by_step_directions": [
+      {"step": 1, "instruction": "Enter through Main Entrance / Lobby.", "landmark": "Main Entrance / Lobby", "icon": "🚪"},
+      {"step": 2, "instruction": "Walk past Central Atrium & Help Desk.", "landmark": "Central Atrium & Help Desk", "icon": "🚶"},
+      {"step": 3, "instruction": "Take Main Staircase A down to Basement Level 1 (B1).", "landmark": "Main Staircase A", "icon": "🪜"},
+      {"step": 4, "instruction": "Follow BLUE wall lighting strip along Diagnostic Corridor to Desk R1.", "landmark": "Blue Corridor & Desk R1", "icon": "🔵"},
+      {"step": 5, "instruction": "MRI is Room B1-01 and CT Scan is Room B1-04.", "landmark": "Rooms B1-01 / B1-04", "icon": "📍"}
+    ],
+    "visual_landmarks": ["Main Entrance / Lobby", "Central Atrium", "Main Staircase A", "Blue Striped Wall", "Desk R1", "MRI Room B1-01"],
+    "wheelchair_accessible_route": [
+      {"step": 1, "instruction": "Enter via Main Entrance Wheelchair Ramp.", "landmark": "Main Entrance / Wheelchair Ramp", "icon": "♿"},
+      {"step": 2, "instruction": "Proceed across Central Atrium toward lift bank.", "landmark": "Central Atrium & Help Desk", "icon": "🚶"},
+      {"step": 3, "instruction": "Use Elevator Bay 1 (Heavy stretcher / power wheelchair rated) down to B1.", "landmark": "Elevator Bay 1 (Wheelchair Priority)", "icon": "🛗"},
+      {"step": 4, "instruction": "Exit into B1 Blue Corridor with wide turn radius to Desk R1 & Room B1-01.", "landmark": "Radiology MRI / CT (Room B1-01)", "icon": "📍"}
+    ],
+    "standard_coordinates": [
+      [10, 50, "Main Entrance / Lobby"],
+      [25, 50, "Central Atrium & Help Desk"],
+      [40, 65, "Main Staircase A (Down to B1)"],
+      [62, 46, "Blue Diagnostic Corridor & Desk R1"],
+      [87, 44, "Radiology MRI / CT / X-Ray (Room B1-01)"]
+    ],
+    "wheelchair_coordinates": [
+      [10, 50, "Main Entrance / Wheelchair Ramp"],
+      [25, 50, "Central Atrium & Help Desk"],
+      [40, 35, "Elevator Bay 1 (Stretcher Rated to B1)"],
+      [87, 44, "Radiology MRI / CT / X-Ray (Room B1-01)"]
+    ]
+  },
+  {
+    "origin": "Main Entrance / Help Desk",
+    "destination_dept_id": "DEPT_NEUROLOGY",
+    "floor_level": "3rd Floor",
+    "elevator_stair_notes": "3rd Floor; Elevator Bay 1 recommended for priority stroke and wheelchair access.",
+    "step_by_step_directions": [
+      {"step": 1, "instruction": "Enter through Main Entrance / Lobby.", "landmark": "Main Entrance / Lobby", "icon": "🚪"},
+      {"step": 2, "instruction": "Walk past Central Atrium & Help Desk.", "landmark": "Central Atrium & Help Desk", "icon": "🚶"},
+      {"step": 3, "instruction": "Take Main Staircase A up to the 3rd Floor.", "landmark": "Main Staircase A", "icon": "🪜"},
+      {"step": 4, "instruction": "Cross into Building B North Wing past the EEG/EMG Lab.", "landmark": "Building B EEG Lab", "icon": "🧠"},
+      {"step": 5, "instruction": "Room 312 is at the quiet end of the hallway.", "landmark": "Room 312 - Neuro Care", "icon": "📍"}
+    ],
+    "visual_landmarks": ["Main Entrance / Lobby", "Central Atrium", "Main Staircase A", "EEG Lab", "Room 312"],
+    "wheelchair_accessible_route": [
+      {"step": 1, "instruction": "Enter via smooth Wheelchair Ramp at Main Entrance.", "landmark": "Main Entrance / Wheelchair Ramp", "icon": "♿"},
+      {"step": 2, "instruction": "Cross Central Atrium toward Priority Lift Bank.", "landmark": "Central Atrium & Help Desk", "icon": "🚶"},
+      {"step": 3, "instruction": "Take Elevator Bay 1 (Priority Stroke Override) to 3rd Floor.", "landmark": "Elevator Bay 1 (Wheelchair Priority)", "icon": "🛗"},
+      {"step": 4, "instruction": "Follow smooth level vinyl flooring into Building B Room 312.", "landmark": "Room 312 - Neuro Care", "icon": "📍"}
+    ],
+    "standard_coordinates": [
+      [10, 50, "Main Entrance / Lobby"],
+      [25, 50, "Central Atrium & Help Desk"],
+      [40, 65, "Main Staircase A (Up to 3rd Floor)"],
+      [46, 78, "Building B North Corridor & EEG Lab"],
+      [44, 88, "Neurology & Stroke Care (Room 312)"]
+    ],
+    "wheelchair_coordinates": [
+      [10, 50, "Main Entrance / Wheelchair Ramp"],
+      [25, 50, "Central Atrium & Help Desk"],
+      [40, 35, "Elevator Bay 1 (Priority Lift to 3rd Fl)"],
+      [44, 88, "Neurology & Stroke Care (Room 312)"]
+    ]
+  },
+  {
+    "origin": "Main Entrance / Help Desk",
+    "destination_dept_id": "DEPT_PATHOLOGY",
+    "floor_level": "1st Floor",
+    "elevator_stair_notes": "1st Floor; Main Staircase A / Escalator or Elevator Bay 1 (step-free).",
+    "step_by_step_directions": [
+      {"step": 1, "instruction": "Enter through Main Entrance / Lobby.", "landmark": "Main Entrance / Lobby", "icon": "🚪"},
+      {"step": 2, "instruction": "Proceed across Central Atrium & Help Desk.", "landmark": "Central Atrium & Help Desk", "icon": "🚶"},
+      {"step": 3, "instruction": "Take Main Staircase A / Central Escalator up to 1st Floor.", "landmark": "Main Staircase A / Escalator", "icon": "🪜"},
+      {"step": 4, "instruction": "Turn right past Pharmacy A and scan barcode at Token Kiosk P1.", "landmark": "Pharmacy A & Kiosk P1", "icon": "🎟️"},
+      {"step": 5, "instruction": "Enter Room 104 Phlebotomy Hall when your token is called.", "landmark": "Room 104 - Pathology Lab", "icon": "📍"}
+    ],
+    "visual_landmarks": ["Main Entrance / Lobby", "Central Atrium", "Main Staircase A", "Pharmacy A", "Token Kiosk P1", "Room 104"],
+    "wheelchair_accessible_route": [
+      {"step": 1, "instruction": "Enter via Main Entrance Wheelchair Ramp.", "landmark": "Main Entrance / Wheelchair Ramp", "icon": "♿"},
+      {"step": 2, "instruction": "Cross Central Atrium toward Elevator Bay 1.", "landmark": "Central Atrium & Help Desk", "icon": "🚶"},
+      {"step": 3, "instruction": "Use Elevator Bay 1 (avoiding stairs and escalators) to reach 1st Floor.", "landmark": "Elevator Bay 1 (Wheelchair Priority)", "icon": "🛗"},
+      {"step": 4, "instruction": "Proceed past Pharmacy A to Kiosk P1 and wheel-in blood draw Room 104.", "landmark": "Room 104 - Pathology Lab", "icon": "📍"}
+    ],
+    "standard_coordinates": [
+      [10, 50, "Main Entrance / Lobby"],
+      [25, 50, "Central Atrium & Help Desk"],
+      [40, 65, "Main Staircase A / Escalator (1st Fl)"],
+      [58, 46, "Pharmacy A & Token Kiosk P1"],
+      [70, 46, "Pathology & Blood Lab (Room 104)"]
+    ],
+    "wheelchair_coordinates": [
+      [10, 50, "Main Entrance / Wheelchair Ramp"],
+      [25, 50, "Central Atrium & Help Desk"],
+      [40, 35, "Elevator Bay 1 (Avoid Escalator - 1st Fl)"],
+      [70, 46, "Pathology & Blood Lab (Room 104)"]
+    ]
+  },
+  {
+    "origin": "Main Entrance / Help Desk",
+    "destination_dept_id": "DEPT_OPHTHALMOLOGY",
+    "floor_level": "2nd Floor",
+    "elevator_stair_notes": "2nd Floor; Main Staircase A or Elevator Bay 1 (Braille & tactile floor guides).",
+    "step_by_step_directions": [
+      {"step": 1, "instruction": "Enter through Main Entrance / Lobby.", "landmark": "Main Entrance / Lobby", "icon": "🚪"},
+      {"step": 2, "instruction": "Walk past Central Atrium & Help Desk.", "landmark": "Central Atrium & Help Desk", "icon": "🚶"},
+      {"step": 3, "instruction": "Take Main Staircase A up to the 2nd Floor.", "landmark": "Main Staircase A", "icon": "🪜"},
+      {"step": 4, "instruction": "Follow raised yellow tactile strips into Building C past Optical Shop.", "landmark": "Tactile Strip & Optical Shop", "icon": "🟡"},
+      {"step": 5, "instruction": "Room 210 is right after the Optometry testing lab.", "landmark": "Room 210 - Eye Clinic", "icon": "📍"}
+    ],
+    "visual_landmarks": ["Main Entrance / Lobby", "Central Atrium", "Main Staircase A", "Yellow Tactile Strip", "Apex Optical Shop", "Room 210"],
+    "wheelchair_accessible_route": [
+      {"step": 1, "instruction": "Enter via smooth level garden path at Main Entrance.", "landmark": "Main Entrance / Level Ramp", "icon": "♿"},
+      {"step": 2, "instruction": "Cross Central Atrium following high-contrast floor markings.", "landmark": "Central Atrium & Help Desk", "icon": "🚶"},
+      {"step": 3, "instruction": "Take Elevator Bay 1 (Braille & Audio Guide) to 2nd Floor.", "landmark": "Elevator Bay 1 (Wheelchair Priority)", "icon": "🛗"},
+      {"step": 4, "instruction": "Follow yellow tactile corridor straight into Building C Room 210.", "landmark": "Room 210 - Eye Clinic", "icon": "📍"}
+    ],
+    "standard_coordinates": [
+      [10, 50, "Main Entrance / Lobby"],
+      [25, 50, "Central Atrium & Help Desk"],
+      [40, 65, "Main Staircase A (Up to 2nd Floor)"],
+      [64, 24, "Building C Tactile Strip & Optical Shop"],
+      [87, 18, "Ophthalmology & Eye Clinic (Room 210)"]
+    ],
+    "wheelchair_coordinates": [
+      [10, 50, "Main Entrance / Level Ramp"],
+      [25, 50, "Central Atrium & Help Desk"],
+      [40, 35, "Elevator Bay 1 (Braille Lift to 2nd Fl)"],
+      [87, 18, "Ophthalmology & Eye Clinic (Room 210)"]
+    ]
+  }
+]

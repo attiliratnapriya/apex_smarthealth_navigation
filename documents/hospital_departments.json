@@ -1,0 +1,129 @@
+[
+  {
+    "dept_id": "DEPT_EMERGENCY",
+    "name": "Emergency & Trauma Bay",
+    "building": "Building A",
+    "floor": "Ground Floor",
+    "wing": "Red Bay Entrance",
+    "room_number": "Triage Desk 1 & Resuscitation Bays 1-4",
+    "symptoms_handled": [
+      "severe trauma", "sudden collapse", "acute chest pain", "unconsciousness",
+      "heavy bleeding", "stroke", "head injury", "poisoning", "severe burn",
+      "extreme breathing difficulty", "anaphylaxis", "critical emergency"
+    ],
+    "triage_level": "EMERGENCY",
+    "operating_hours": "24 / 7 / 365 Days Open",
+    "token_desk": "Direct Triage Check-in (Instant Priority Tagging)"
+  },
+  {
+    "dept_id": "DEPT_CARD",
+    "name": "Cardiology & Cardiac Care",
+    "building": "Building A",
+    "floor": "2nd Floor",
+    "wing": "Wing East",
+    "room_number": "Room 205 (Consultation) / Room 208 (ECG & Echo)",
+    "symptoms_handled": [
+      "chest pain", "angina", "shortness of breath", "heart palpitations",
+      "hypertension", "high blood pressure", "heart attack", "arrhythmia",
+      "cardiac issue", "breathlessness", "dizziness with chest pressure"
+    ],
+    "triage_level": "EMERGENCY",
+    "operating_hours": "Mon - Sat: 8:00 AM - 8:00 PM | Emergency: 24/7",
+    "token_desk": "Counter A-2 (Main Ground Lobby)"
+  },
+  {
+    "dept_id": "DEPT_ORTHO",
+    "name": "Orthopedics & Joint Care",
+    "building": "Building B",
+    "floor": "Ground Floor",
+    "wing": "Wing West",
+    "room_number": "Room 108 (Consultation) & Room 110 (Physiotherapy)",
+    "symptoms_handled": [
+      "bone fracture", "joint swelling", "twisted ankle", "knee injury",
+      "back pain", "arthritis", "shoulder dislocation", "ligament tear",
+      "sprain", "osteoporosis", "difficulty walking", "broken bone"
+    ],
+    "triage_level": "URGENT",
+    "operating_hours": "Mon - Sat: 9:00 AM - 6:00 PM",
+    "token_desk": "Counter B-1 (Building B Entrance Lobby)"
+  },
+  {
+    "dept_id": "DEPT_PEDIATRICS",
+    "name": "Pediatrics & Child Health",
+    "building": "Building C",
+    "floor": "1st Floor",
+    "wing": "Wing South",
+    "room_number": "Room 120 (General Pediatrician) / Room 122 (Vaccination Desk)",
+    "symptoms_handled": [
+      "child fever", "infant cough", "pediatric rash", "toddler vomiting",
+      "childhood vaccination", "growth checkup", "pediatric abdominal pain",
+      "baby crying incessantly", "ear infection in child", "pediatric asthma"
+    ],
+    "triage_level": "ROUTINE",
+    "operating_hours": "Mon - Sat: 8:30 AM - 7:00 PM | Sun: 9:00 AM - 1:00 PM",
+    "token_desk": "Counter C-1 (Building C Ground Floor)"
+  },
+  {
+    "dept_id": "DEPT_RADIOLOGY",
+    "name": "Radiology & Diagnostic Imaging (MRI / CT / X-Ray)",
+    "building": "Building A",
+    "floor": "Basement 1",
+    "wing": "Blue Corridor",
+    "room_number": "Desk R1 / Rooms B1-01 (MRI), B1-04 (CT), B1-08 (X-Ray)",
+    "symptoms_handled": [
+      "mri scan", "ct scan", "x-ray", "ultrasound", "mammography",
+      "brain scan", "abdominal scan", "bone density", "pet-ct", "imaging appointment"
+    ],
+    "triage_level": "DIAGNOSTIC",
+    "operating_hours": "24/7 Emergency Scanning | Routine: Mon - Sat 7:30 AM - 9:00 PM",
+    "token_desk": "Counter R-1 (Basement 1 Imaging Reception)"
+  },
+  {
+    "dept_id": "DEPT_NEUROLOGY",
+    "name": "Neurology & Stroke Care Center",
+    "building": "Building B",
+    "floor": "3rd Floor",
+    "wing": "Wing North",
+    "room_number": "Room 312 (Neurology Clinic) & Room 315 (EEG Diagnostics)",
+    "symptoms_handled": [
+      "chronic migraine", "brain scan review", "seizure", "epilepsy",
+      "numbness", "facial drooping", "memory loss", "parkinson's",
+      "nerve pain", "dizziness", "balance loss", "tremor"
+    ],
+    "triage_level": "URGENT",
+    "operating_hours": "Mon - Sat: 9:00 AM - 5:30 PM",
+    "token_desk": "Counter B-2 (Building B Ground Floor)"
+  },
+  {
+    "dept_id": "DEPT_PATHOLOGY",
+    "name": "Pathology & Blood Collection Laboratory",
+    "building": "Building A",
+    "floor": "1st Floor",
+    "wing": "Wing Central",
+    "room_number": "Room 104 (Phlebotomy Blood Drawing Hall)",
+    "symptoms_handled": [
+      "blood test", "fasting blood sample", "urine test", "thyroid test",
+      "lipid profile", "cbc test", "blood sugar test", "routine checkup lab",
+      "pathology sample", "biopsy submission"
+    ],
+    "triage_level": "ROUTINE",
+    "operating_hours": "Mon - Sun: 6:30 AM - 8:00 PM",
+    "token_desk": "Automated Token Kiosk P1 at Room 104 Entrance"
+  },
+  {
+    "dept_id": "DEPT_OPHTHALMOLOGY",
+    "name": "Ophthalmology & Eye Care Clinic",
+    "building": "Building C",
+    "floor": "2nd Floor",
+    "wing": "Wing East",
+    "room_number": "Room 210 (Eye Clinic) & Room 212 (Optometry)",
+    "symptoms_handled": [
+      "blurry vision", "eye strain", "cataract check", "eye pain",
+      "red eye", "glaucoma", "vision test", "spectacles prescription",
+      "retinal checkup", "double vision"
+    ],
+    "triage_level": "ROUTINE",
+    "operating_hours": "Mon - Sat: 9:00 AM - 5:00 PM",
+    "token_desk": "Counter C-2 (Building C Ground Floor)"
+  }
+]
